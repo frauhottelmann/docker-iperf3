@@ -15,7 +15,7 @@ Images are published to `ghcr.io/frauhottelmann/iperf3`.
 | Tag | Built from |
 | --- | --- |
 | `latest` | the most recent release (git tag) |
-| `3.20.0`, `3.20`, `3` | a release, named after the iperf3 version in Alpine |
+| `3.22.1`, `3.22`, `3` | a release, named after the iperf3 version in Alpine |
 | `edge` | the latest commit on `master`, rebuilt weekly for Alpine security fixes |
 | `sha-<commit>` | a specific commit on `master` |
 
