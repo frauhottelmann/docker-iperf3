@@ -1,9 +1,9 @@
 FROM alpine:3
 
 # iperf3 version from the Alpine repositories. "~=" accepts any package
-# revision (e.g. 3.22.1-r0, 3.22.1-r1), so Alpine rebuilds don't break the build.
+# revision (e.g. 3.22.2-r0, 3.22.2-r1), so Alpine rebuilds don't break the build.
 # Keep this in sync with the git tag of a release.
-ARG IPERF3_VERSION=3.22.1
+ARG IPERF3_VERSION=3.22.2
 
 # Pull in Alpine security fixes for packages of the base image that are not
 # in the published alpine:3 image yet. CI passes the current date as
